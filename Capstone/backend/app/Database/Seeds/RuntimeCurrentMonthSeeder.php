@@ -30,9 +30,14 @@ class RuntimeCurrentMonthSeeder extends Seeder
 
         // === PHASE 3: Domain + Composed Entities ===
         $this->call('DishSeeder');
+<<<<<<< HEAD:Capstone/backend/app/Database/Seeds/RuntimeCurrentMonthSeeder.php
         $this->call('CsvDishSeeder');
         $this->call('DishCompositionSeeder');
         $this->call('CsvMenuDishSeeder');
+=======
+        $this->call('DishCompositionSeeder');
+        $this->call('MenuDishSeeder');
+>>>>>>> 337790cee67e6e28487404d39c4ae4fa9a065ae1:backend/app/Database/Seeds/RuntimeCurrentMonthSeeder.php
         $this->call('MenuScheduleSeeder');
 
         // === PHASE 4: Runtime-relative operational scenario ===

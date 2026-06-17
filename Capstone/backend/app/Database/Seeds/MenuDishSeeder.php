@@ -47,6 +47,7 @@ class MenuDishSeeder extends Seeder
             }
         }
 
+<<<<<<< HEAD:Capstone/backend/app/Database/Seeds/MenuDishSeeder.php
         // 2. Add an EXTRA dish to Paket 1 Siang (Test Multiple Dishes per Slot)
         // Assume mealTimeIds[1] is Siang
         $rows[] = [
@@ -56,6 +57,9 @@ class MenuDishSeeder extends Seeder
         ];
 
         // 3. Setup Suplemen Extra (Menu 12)
+=======
+        // 2. Setup Suplemen Extra (Menu 12)
+>>>>>>> 337790cee67e6e28487404d39c4ae4fa9a065ae1:backend/app/Database/Seeds/MenuDishSeeder.php
         // Only Pagi and Sore have supplements
         $rows[] = [
             'menu_id'      => 12,

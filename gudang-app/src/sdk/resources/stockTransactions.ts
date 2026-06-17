@@ -128,7 +128,11 @@ export class StockTransactionsResource {
    *
    * @endpoint POST /api/v1/stock-transactions/{id}/submit-revision
    * @access   admin | gudang
+<<<<<<< HEAD:gudang-app/src/sdk/resources/stockTransactions.ts
    * @param payload - Same detail contract as create. The backend creates a pending child revision on first submit, then reuses/replaces that same pending revision when the parent is submitted again before admin review.
+=======
+   * @param payload - Same detail contract as create. The backend creates a pending child revision on first submit, then reuses and replaces that same pending child payload if the parent is resubmitted before admin review.
+>>>>>>> 337790cee67e6e28487404d39c4ae4fa9a065ae1:frontend/src/sdk/resources/stockTransactions.ts
    * @returns {Promise<ApiMessageDataResponse<StockTransactionRevisionResult>>}
    * @throws {ValidationApiError} if validation fails (400)
    * @throws {AuthenticationApiError} if no valid Bearer token is provided (401)
